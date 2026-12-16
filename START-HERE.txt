@@ -1,0 +1,27 @@
+BVP CAMPUS   /   Windows local setup
+
+1. Purana Java server stop karein. ZIP ko naye folder mein extract karein.
+2. Workbench mein apne local MySQL 8 admin se connect karein. Open SQL Script
+   se database/SETUP_DEMO.sql kholen. Koi text select kiye bina Ctrl+Shift+Enter.
+   The standalone BVP-Campus-Setup.sql is identical. Run only ONE of the two.
+   Expected new installation: bvpcampus10, 23 tables, 10 students, 12 photos.
+   If the server port is different from 3306, set CAMPUS_PORT in demo-local.properties.
+   The old database and accounts stay untouched. No demo data is copied from them.
+3. IntelliJ mein folder with pom.xml open karein. Select JDK 17 or 21, reload Maven.
+   Use the folder containing pom.xml and demo-local.properties as your working directory.
+   Remove old SPRING_DATASOURCE_* overrides if present. No .env is needed.
+4. Windows: CHECK_DB.cmd par double-click. It uses the MySQL driver in your Maven
+   cache and performs read-only checks. If the driver is missing, reload Maven first.
+5. DB CHECK PASSED ke baad BvpApplication.java run karein.
+   Home    http://127.0.0.1:8080/
+   Admin   http://127.0.0.1:8080/admin-login.html
+   ID      bvpadmin
+   Initial password is CAMPUS_ADMIN_PASSWORD in demo-local.properties.
+   First startup creates the ERP admin only if no admin exists. Change the password
+   in My profile. Never enter the MySQL password on the web form.
+6. Optional: run database/VERIFY.sql after first startup to verify admin and tables.
+
+This is a private localhost demo. Keep the installer and demo-local.properties
+private. Use clean deployment credentials before real records or public hosting.
+The staff photograph is not a verified portrait of the MD. Replace the image and
+caption together if you have an approved portrait. SMS/WhatsApp default to log mode.

@@ -1,0 +1,11 @@
+.env
+uploads/
+target/
+*.log
+.idea/
+.vscode/
+
+database/SETUP_DEMO.sql
+database/01_create_database.sql
+
+demo-local.properties

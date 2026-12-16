@@ -1,0 +1,8 @@
+.login-budget{font-size:13px;line-height:1.5;font-weight:500;margin:12px 0 4px;text-align:left;color:inherit;font-variant-numeric:tabular-nums}
+.login-budget.locked{color:#b52927}
+#lf button:disabled{opacity:.6;cursor:not-allowed}
+#lf .pass-field{position:relative}
+#lf .pass-field input{padding-right:88px}
+#lf .pass-field #show{position:absolute;right:5px;top:50%;transform:translateY(-50%);height:34px;border:0;background:transparent;color:#194879;padding:0 8px;font:600 13px system-ui;cursor:pointer}
+#lf .pass-field #show:focus-visible{outline:2px solid #12609f}
+#lf #show{white-space:nowrap}

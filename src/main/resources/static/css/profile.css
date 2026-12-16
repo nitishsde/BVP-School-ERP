@@ -1,0 +1,21 @@
+/* Profile card (all dashboards) */
+.pcard{display:grid;grid-template-columns:200px 1fr;gap:28px;align-items:start;font-family:inherit}
+.pc-left{text-align:center}
+.pc-av{width:140px;height:140px;margin:0 auto 12px;border-radius:50%!important;overflow:hidden;background:linear-gradient(145deg,#7500c0,#b24cff);color:#fff;display:grid;place-items:center;font-size:48px;font-weight:600;box-shadow:0 0 0 4px #fff,0 0 0 6px #d9b8ff,0 10px 22px rgba(0,0,0,.18)}
+.pc-av img{width:100%;height:100%;object-fit:cover;display:block}
+.pc-btns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}.pc-hint{font-size:12px;color:#6b7080;margin:10px 0 0}
+.pc-msg{min-height:18px;margin:8px 0 0;font-size:13px}.fm.ok{color:#0a7a3b}.fm.bad,.fm.err{color:#b3261e}
+.pc-right h4{margin:0;font-size:22px}.pc-role{margin:2px 0 14px;font-size:12px;letter-spacing:.12em;color:#7500c0;font-weight:600}
+.pc-right h5{margin:22px 0 10px;font-size:15px;border-bottom:1px solid #e1e4ea;padding-bottom:6px}
+.pc-facts{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;font-size:14px}.pc-facts dt{color:#6b7080}.pc-facts dd{margin:0;word-break:break-word}
+.pc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}.pc-f.wide{grid-column:1/-1}
+.pc-f label{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+.pc-f input,.pc-f select,.pc-f textarea{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #c9ced8;border-radius:6px;font:inherit;background:#fff;color:#14161b}
+.pc-f textarea{resize:vertical;min-height:70px}.pc-f [aria-invalid=true]{border-color:#b3261e}.pc-err{display:block;color:#b3261e;font-size:12px;min-height:14px;margin-top:3px}
+.pc-act{display:flex;gap:14px;align-items:center;margin-top:16px;flex-wrap:wrap}
+@media(max-width:760px){.pcard{grid-template-columns:1fr}.pc-grid{grid-template-columns:1fr}.pc-facts{grid-template-columns:1fr 1fr}}
+html[data-theme=dark] .pc-av{box-shadow:0 0 0 4px #1a1a1a,0 0 0 6px #6b3a99}
+
+.mb16{margin-bottom:16px}.cbx{display:inline!important;width:auto!important;margin-right:8px}
+.pc-f label{margin:0 0 5px!important;padding:0!important}.pc-f input,.pc-f select,.pc-f textarea{margin:0!important}.pc-f{margin:0!important}
+[hidden]{display:none!important}

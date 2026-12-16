@@ -1,0 +1,24 @@
+# Environment and passwords
+.env
+.env.*
+demo-local.properties
+
+# IntelliJ
+.idea/
+*.iml
+.run/
+
+# Build files
+target/
+*.class
+*.log
+
+# Uploaded files
+uploads/
+
+# Local database scripts
+/database/
+
+# Local testing
+CHECK_DB.cmd
+CheckBvp.java

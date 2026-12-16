@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ERP Login | Bal Vidyalaya Prasadpur</title>
+<meta name="description" content="Staff and student ERP login for Bal Vidyalaya Prasadpur.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="images/logo-sm.png">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="css/login-controls.css">
+</head>
+<body data-erp="login">
+<div class="lg-wrap">
+  <section class="lg-side" aria-label="About">
+    <img src="images/logo-sm.png" alt="Bal Vidyalaya Prasadpur logo" width="86" height="82">
+    <h1>BVP School ERP</h1>
+    <p>One sign in for the administration office, teachers and students of Bal Vidyalaya Prasadpur.</p>
+    <ul><li>Student records, fees and attendance</li><li>Admission forms and enquiries</li><li>Website notices, news and gallery</li></ul>
+  </section>
+  <main class="lg-main">
+    <div class="lg-card">
+      <h2>Sign in</h2>
+      <p class="sub">Choose your account type.</p>
+      <div class="tabs" role="tablist" id="tabs"><button type="button" role="tab" data-r="admin" class="on">Admin</button><button type="button" role="tab" data-r="teacher">Teacher</button><button type="button" role="tab" data-r="student">Student</button></div>
+      <form id="lf" novalidate>
+        <label class="fl" for="u">User ID<input id="u" type="text" maxlength="80" autocomplete="username" required></label>
+        <div class="fl"><label for="p">Password</label><div class="pass-field"><input id="p" type="password" maxlength="200" autocomplete="current-password" required><button id="show" type="button">Show</button></div></div>
+        <div id="cap"></div>
+        <p class="err" id="er" role="alert"></p>
+        <button class="btn full" type="submit" id="go">Sign in</button>
+      </form>
+      <p class="note">Student ID and password are given by the school office. Forgot the password? Call 9794377052.<br><a href="index.html">Back to the school website</a></p>
+    </div>
+  </main>
+</div>
+<script src="js/login-controls.js"></script><script src="js/api.js"></script>
+<script src="js/erp.js"></script>
+<script src="js/admin-login.js"></script>
+</body>
+</html>
