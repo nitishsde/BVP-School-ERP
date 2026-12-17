@@ -1,7 +1,7 @@
 # BVP demo only. Enter connection values in Render, never in Git.
 services:
   - type: web
-    name: bvp-school-erp
+    name: bvp
     runtime: docker
     plan: free
     region: singapore
