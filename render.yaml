@@ -1,0 +1,44 @@
+# BVP demo only. Enter connection values in Render, never in Git.
+services:
+  - type: web
+    name: bvp-school-erp
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: main
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /index.html
+    envVars:
+      # Reuse the project's existing Spring profile for cloud deployment.
+      - key: SPRING_PROFILES_ACTIVE
+        value: railway
+      - key: MYSQLHOST
+        sync: false
+      - key: MYSQLPORT
+        value: "4000"
+      - key: MYSQLDATABASE
+        value: bvperpdemo
+      - key: MYSQLUSER
+        sync: false
+      - key: MYSQLPASSWORD
+        sync: false
+      - key: SPRING_DATASOURCE_URL
+        value: 'jdbc:mysql://${MYSQLHOST}:${MYSQLPORT}/${MYSQLDATABASE}?sslMode=VERIFY_IDENTITY&serverTimezone=Asia/Kolkata&characterEncoding=utf8&tinyInt1isBit=false&connectTimeout=15000'
+      - key: CAMPUS_ADMIN
+        value: bvpadmin
+      - key: CAMPUS_ADMIN_PASSWORD
+        sync: false
+      - key: CAMPUS_CAPTCHA
+        generateValue: true
+      - key: SCHEMA_INIT
+        value: always
+      - key: SPRING_DATASOURCE_HIKARI_MAXIMUM_POOL_SIZE
+        value: "3"
+      - key: SPRING_DATASOURCE_HIKARI_MINIMUM_IDLE
+        value: "0"
+      - key: JAVA_TOOL_OPTIONS
+        value: "-XX:ActiveProcessorCount=2 -Xss512k"
+      - key: SMS_PROVIDER
+        value: LOG
+      - key: WHATSAPP_MODE
+        value: LOG
